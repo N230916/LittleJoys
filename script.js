@@ -10,3 +10,15 @@ else{
     greeting="Good Evening! Make someone's day special.";
 }
 document.getElementById("greeting").textContent=greeting;
+
+
+
+
+document.addEventListener("DOMContentLoaded",function(){
+    const welcomeButton=document.getElementById("welcomeBtn");
+    welcomeButton.addEventListener("click",function(){
+        alert("Welcome to Little joys! Little things,big happiness!")
+
+    });
+
+});
